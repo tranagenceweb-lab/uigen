@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/queenc/Downloads/uigen/**)",
+      "Bash(npm install:*)",
+      "Bash(npm ls:*)",
+      "Bash(npm info:*)",
+      "Bash(node -e \"const v=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const arr=JSON.parse\\(v\\); console.log\\(arr.slice\\(-5\\).join\\(''''\\\\n''''\\)\\)\")",
+      "Bash(node -e \"const v=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const arr=JSON.parse\\(v\\); console.log\\(arr.filter\\(x=>x.startsWith\\(''''2''''\\)\\).join\\(''''\\\\n''''\\)\\)\")",
+      "Bash(npm audit:*)",
+      "Bash(node -e \"const v=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const arr=JSON.parse\\(v\\); const v5=arr.filter\\(x=>x.startsWith\\(''''5.''''\\)\\); console.log\\(''''v5 latest:'''', v5[v5.length-1]\\); const v6=arr.filter\\(x=>x.startsWith\\(''''6.''''\\)\\); console.log\\(''''v6 latest:'''', v6[v6.length-1]\\)\")",
+      "Bash(node -e \"const v=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const arr=JSON.parse\\(v\\); console.log\\(''''Latest 5:'''', arr.slice\\(-5\\).join\\(''''\\\\n''''\\)\\)\")",
+      "Bash(npm test:*)",
+      "Bash(npm run:*)",
+      "Bash(npx vitest:*)",
+      "mcp__playwright__browser_navigate",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_network_requests",
+      "mcp__playwright__browser_evaluate",
+      "Bash(find /Users/queenc/Downloads/uigen/src -type f -name *prompt*)",
+      "mcp__playwright__browser_click"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/queenc/Downloads/uigen/**)",
+      "Bash(npm run:*)",
+      "Bash(curl:*)",
+      "Bash(open:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(echo \"Exit: $?\")",
+      "Read(//tmp/**)",
+      "Bash(screencapture -x /tmp/uigen_screenshot.png)",
+      "Bash(screencapture /tmp/uigen_screenshot.png)",
+      "Bash(osascript:*)",
+      "Bash(screencapture /tmp/uigen2.png)",
+      "Bash(node -e \":*)",
+      "Bash(grep -v \"^$\")",
+      "Bash(python3:*)"
+    ]
+  }
+}
